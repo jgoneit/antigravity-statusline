@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# settings.json backups
+*.bak.*
+
+# Python cache from docs/render_demo.py
+__pycache__/
+
+# Local agent configs — machine-specific, never shipped
+.claude/
+CLAUDE.md
+.agents/
+.agent/
+AGENTS.md
+GEMINI.md
